@@ -1,7 +1,7 @@
 ## GreyFish User Guide
 
 ### Peer Review
-The agency publications included in the GreyFish data sets differ widely in the level of peer review they undergo and the degree of editorial polishing they receive. For more information, refer to the description of each report series via the GreyFish Search Portal.
+The agency publications included in the GreyFish data sets differ widely in the level of peer review they undergo and the degree of editorial polishing they receive. For more information, refer to the description of each report series via the [GreyFish Search Portal](https://github.com/SOLV-Code/GreyFish/wiki/2-Search-Portal).
 
 ### Citation
 If you use any of the datasets, please cite them according to this example: *GreyFish (2012) Base Dataset v1 March 2012. Available on-line at www.solv.ca/GreyFish*. Any stand-alone documents (pdf, pps) include citation information. R code should be attributed to the author, as identified in the header of each file.
