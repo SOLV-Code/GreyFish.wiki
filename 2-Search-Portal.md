@@ -15,15 +15,15 @@ Follow the links below to search through agency publications and find out more a
 
 ### National Marine Fisheries Service (US-NMFS)
 
-    Report types: [Northwest Fisheries Science Center](http://www.nwfsc.noaa.gov/publications/scipubs/index.cfm), [Alaska FSC](http://www.afsc.noaa.gov/Publications/default.htm)
-    Search: [Northwest Fisheries Science Center](http://www.nwfsc.noaa.gov/publications/searchdoc.cfm), [Alaska Fisheries Science Center](http://access.afsc.noaa.gov/pubs/search.cfm)
+* Report types: [Northwest Fisheries Science Center](http://www.nwfsc.noaa.gov/publications/scipubs/index.cfm), [Alaska FSC](http://www.afsc.noaa.gov/Publications/default.htm)
+* Search: [Northwest Fisheries Science Center](http://www.nwfsc.noaa.gov/publications/searchdoc.cfm), [Alaska Fisheries Science Center](http://access.afsc.noaa.gov/pubs/search.cfm)
 
 ### New Zealand Ministry of Fisheries / Ministry of Primary Industries (NZ-MoF)
 
-    Search: [MoF Document Library,](http://fs.fish.govt.nz/Page.aspx?pk=61&tk=209)
+* Search: [MoF Document Library,](http://fs.fish.govt.nz/Page.aspx?pk=61&tk=209)
 
 ### Marine Scotland (SCOT-MS)
-        Report descriptions and lists: [Science (since 2010)](http://www.scotland.gov.uk/Topics/marine/science/Publications/publicationslatest/Science), [Science (up to 2009)](http://www.scotland.gov.uk/Topics/marine/science/Publications/FRS-Reports)
+* Report descriptions and lists: [Science (since 2010)](http://www.scotland.gov.uk/Topics/marine/science/Publications/publicationslatest/Science), [Science (up to 2009)](http://www.scotland.gov.uk/Topics/marine/science/Publications/FRS-Reports)
 
 ### Other Resources
         American Fisheries Society - Fisheries Reports Archive
