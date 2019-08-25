@@ -26,7 +26,7 @@ Follow the links below to search through agency publications and find out more a
 * Report descriptions and lists: [Science (since 2010)](http://www.scotland.gov.uk/Topics/marine/science/Publications/publicationslatest/Science), [Science (up to 2009)](http://www.scotland.gov.uk/Topics/marine/science/Publications/FRS-Reports)
 
 ### Other Resources
-        American Fisheries Society - Fisheries Reports Archive
-        European Union OpenGrey Project - Multidisciplinary archive
-        US Federal Technical Report Archive & Image Library (TRAIL)
-        GreySource - Index of online resources
+* [American Fisheries Society - Fisheries Reports Archive](http://fisheriesreports.org/)
+* [European Union OpenGrey Project - Multidisciplinary archive](http://www.opengrey.eu/)
+* [US Federal Technical Report Archive & Image Library (TRAIL)](http://www.technicalreports.org/trail/search/)
+* [GreySource - Index of online resources](http://www.greynet.org/greysourceindex.html)
