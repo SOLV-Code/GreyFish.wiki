@@ -12,4 +12,4 @@ Here's how you can help build this resource:
 
 **Code** - Write some R code to explore or manage the ever-growing data set. We'll add your code to the Tools page.
 
-For all of the above, write to GreyFish(at)solv.ca or start a conversation on the [issues page](https://github.com/SOLV-Code/GreyFish/issues)
+For all of the above, write to GreyFish(at)solv.ca or start a conversation on the [issues page](https://github.com/SOLV-Code/GreyFish/issues).
