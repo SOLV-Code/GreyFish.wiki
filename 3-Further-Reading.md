@@ -2,8 +2,6 @@
 
 Fawcett (2018)  Using Interactive Shiny Applications to Facilitate Research-Informed Learning and Teaching. Journal of Statistics Education Volume 26, 2018 - Issue 1. [Available online](Using Interactive Shiny Applications to Facilitate Research-Informed Learning and Teaching).
 
-https://amstat.tandfonline.com/doi/full/10.1080/10691898.2018.1436999#.XU8NyXtG2Uk
-
 AFS 2019 has a [special session on Shiny Apps](https://afstws2019.org/sessions/the-role-of-interactive-user-interfaces-in-fisheries-and-wildlife-science/)
 
 
