@@ -8,7 +8,7 @@ Here's how you can help build this resource:
 
 **Explore** - Dig through the data and let us know what you find. We'll link to your results from our Analyses page.
 
-**Expand** - Send us data to include. Refer to the GreyFish Data Page for format conventions and metadata we'd like to compile.
+**Expand** - Send us data to include. Refer to the [GreyFish Data Page](https://github.com/SOLV-Code/GreyFish/tree/master/DATA) for format conventions and metadata we'd like to compile.
 
 **Code** - Write some R code to explore or manage the ever-growing data set. We'll add your code to the Tools page.
 
