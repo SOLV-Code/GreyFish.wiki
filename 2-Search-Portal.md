@@ -5,7 +5,7 @@ Follow the links below to search through agency publications and find out more a
 ### Fisheries and Oceans Canada (CAN-DFO)
 
 * Report types: [Management](http://www.dfo-mpo.gc.ca/libraries-bibliotheques/reports-rapports-eng.htm), [Science advice](http://www.dfo-mpo.gc.ca/csas-sccs/process-processus/process-processus-eng.htm)
-* Search: [WAVES online library](http://waves-vagues.dfo-mpo.gc.ca/waves-vagues/search-recherche/advanced-avancee), [science publications](http://www.isdm-gdsi.gc.ca/csas-sccs/applications/publications/search-recherche-eng.asp)
+* Search: [WAVES online library](http://waves-vagues.dfo-mpo.gc.ca/waves-vagues/search-recherche/advanced-avancee), [science publications](http://www.isdm-gdsi.gc.ca/csas-sccs/applications/publications/search-recherche-eng.asp),[Federal Science Library](https://fsl-bsf.summon.serialssolutions.com/en/advanced#!/advanced?l=en)
 * [Science review schedule](http://www.isdm-gdsi.gc.ca/csas-sccs/applications/events-evenements/index-eng.asp)
 
 ### Alaska Department of Fish and Game (US-ADFG)
