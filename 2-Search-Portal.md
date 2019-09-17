@@ -2,6 +2,12 @@
 
 Follow the links below to search through agency publications and find out more about the different report series.
 
+
+### Canadian Federal Science Library
+
+* [Fisheries & Oceans Portal](https://science-libraries.canada.ca/eng/fisheries-oceans/)
+
+
 ### Fisheries and Oceans Canada (CAN-DFO)
 
 * Report types: [Management](http://www.dfo-mpo.gc.ca/libraries-bibliotheques/reports-rapports-eng.htm), [Science advice](http://www.dfo-mpo.gc.ca/csas-sccs/process-processus/process-processus-eng.htm)
